@@ -60,7 +60,3 @@ All the data updates dynamically, so exploring trends is seamless.
 
 ---
 
-## **Explore Yourself**
-Clone the repo and dive into the data story:
-```bash
-git clone https://github.com/yourusername/Weather-Analytics.git
